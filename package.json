@@ -2,7 +2,11 @@
   "name": "uni-pay",
   "version": "0.0.1",
   "description": "Uni Platform Paypilot Library",
-  "keywords": ["Uni Platform Paypilot", "Pay", "IFTC"],
+  "keywords": [
+    "Uni Platform Paypilot",
+    "Pay",
+    "IFTC"
+  ],
   "homepage": "https://github.com/IFTC-XLKJ/uni-pay#readme",
   "bugs": {
     "url": "https://github.com/IFTC-XLKJ/uni-pay/issues"
@@ -24,14 +28,17 @@
       "require": "./dist/index.cjs"
     }
   },
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "build": "tsup",
     "dev": "tsup --watch"
   },
   "devDependencies": {
+    "@typescript/typescript6": "^6.0.2",
     "tsup": "^9.0.0",
-    "typescript": "^7.0.2"
+    "typescript": "npm:@typescript/typescript6@^6.0.2"
   }
 }
