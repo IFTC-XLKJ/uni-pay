@@ -4,7 +4,7 @@ export default defineConfig({
     entry: ["src/index.ts"],
     outDir: "dist",
     format: ["esm", "cjs", "iife"],
-    globalName: "PayPilot",
+    // globalName: "PayPilot",
     target: "es2017",
     minify: true,
     sourcemap: true,
