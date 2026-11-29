@@ -1,0 +1,37 @@
+{
+  "name": "uni-pay",
+  "version": "0.0.1",
+  "description": "Uni Platform Paypilot Library",
+  "keywords": ["Uni Platform Paypilot", "Pay", "IFTC"],
+  "homepage": "https://github.com/IFTC-XLKJ/uni-pay#readme",
+  "bugs": {
+    "url": "https://github.com/IFTC-XLKJ/uni-pay/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/IFTC-XLKJ/uni-pay.git"
+  },
+  "license": "MIT",
+  "author": "IFTC",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsup",
+    "dev": "tsup --watch"
+  },
+  "devDependencies": {
+    "tsup": "^9.0.0",
+    "typescript": "^7.0.2"
+  }
+}
